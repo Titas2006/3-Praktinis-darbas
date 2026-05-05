@@ -1,0 +1,3 @@
+C:/Users/s062556/Desktop/3Darbas/cmake-build-debug/CMakeFiles/untitled1.dir
+C:/Users/s062556/Desktop/3Darbas/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/s062556/Desktop/3Darbas/cmake-build-debug/CMakeFiles/rebuild_cache.dir
