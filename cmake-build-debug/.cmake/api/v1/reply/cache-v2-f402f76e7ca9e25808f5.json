@@ -55,7 +55,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "c:/Users/s062556/Desktop/3Darbas/cmake-build-debug"
+			"value" : "c:/Users/s062556/Desktop/3Darbas.cmd/cmake-build-debug"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -575,7 +575,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/Users/s062556/Desktop/3Darbas/cmake-build-debug/CMakeFiles/pkgRedirects"
+			"value" : "C:/Users/s062556/Desktop/3Darbas.cmd/cmake-build-debug/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -647,7 +647,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "C:/Users/s062556/Desktop/3Darbas"
+			"value" : "C:/Users/s062556/Desktop/3Darbas.cmd"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -1291,7 +1291,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/Users/s062556/Desktop/3Darbas/cmake-build-debug"
+			"value" : "C:/Users/s062556/Desktop/3Darbas.cmd/cmake-build-debug"
 		},
 		{
 			"name" : "untitled1_IS_TOP_LEVEL",
@@ -1315,7 +1315,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/Users/s062556/Desktop/3Darbas"
+			"value" : "C:/Users/s062556/Desktop/3Darbas.cmd"
 		}
 	],
 	"kind" : "cache",

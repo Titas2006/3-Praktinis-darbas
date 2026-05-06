@@ -817,8 +817,8 @@
 	"kind" : "cmakeFiles",
 	"paths" : 
 	{
-		"build" : "C:/Users/s062556/Desktop/3Darbas/cmake-build-debug",
-		"source" : "C:/Users/s062556/Desktop/3Darbas"
+		"build" : "C:/Users/s062556/Desktop/3Darbas.cmd/cmake-build-debug",
+		"source" : "C:/Users/s062556/Desktop/3Darbas.cmd"
 	},
 	"version" : 
 	{
