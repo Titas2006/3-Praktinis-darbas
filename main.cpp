@@ -7,9 +7,9 @@ struct menuItemType {
     string menuItem;
     double menuPrice;
 };
-
+// ======= Faila atidarymas ir nuskaitymas
 void getData(menuItemType menuList[], int &count) {
-    ifstream inFile("../menu.txt"); // svarbu CLion
+    ifstream inFile("../menu.txt");
 
     if (!inFile) {
         cout << "Nepavyko atidaryti menu.txt failo!\n";
@@ -34,11 +34,16 @@ void showMenu(menuItemType menuList[], int count) {
              << menuList[i].menuPrice << " EUR\n";
     }
 
-    cout << "\nIveskite numeri (0 - baigti):\n";
+    cout << "\nPasirinkite patiekala (0 - baigti):\n";
 }
-
+// =======Saskaitos isvedimas ==============
 void printCheck(menuItemType menuList[], int pasirinkimai[], int kiekiai[], int n) {
-    ofstream outFile("receipt.txt");
+    ofstream outFile("../receipt.txt");
+
+    if (!outFile) {
+        cout << "Nepavyko sukurti receipt.txt failo!\n";
+        return;
+    }
 
     double suma = 0;
 
@@ -50,26 +55,24 @@ void printCheck(menuItemType menuList[], int pasirinkimai[], int kiekiai[], int 
         double kaina = menuList[idx].menuPrice * kiekiai[i];
         suma += kaina;
 
-        cout << kiekiai[i] << " "
-             << menuList[idx].menuItem << " "
-             << fixed << setprecision(2)
-             << kaina << " EUR\n";
+        cout  << kiekiai[i] << " " << menuList[idx].menuItem << "  "
+              << fixed << setprecision(2) << kaina << " EUR\n";
 
-        outFile << kiekiai[i] << " "
-                << menuList[idx].menuItem << " "
-                << kaina << " EUR\n";
+        outFile << kiekiai[i] << " " << menuList[idx].menuItem << "  "
+                << fixed << setprecision(2) << kaina << " EUR\n"; // <-- pridetas formatavimas
     }
 
     double pvm = suma * 0.21;
     double galutine = suma + pvm;
 
-    cout << "\nPVM (21%): " << pvm << " EUR\n";
-    cout << "Galutine suma: " << galutine << " EUR\n";
+    cout    << "\nPVM (21%):      " << fixed << setprecision(2) << pvm      << " EUR\n";
+    cout    << "Galutine suma:  " << fixed << setprecision(2) << galutine << " EUR\n";
 
-    outFile << "\nPVM (21%): " << pvm << " EUR\n";
-    outFile << "Galutine suma: " << galutine << " EUR\n";
+    outFile << "\nPVM (21%):      " << fixed << setprecision(2) << pvm      << " EUR\n"; // <-- pridetas formatavimas
+    outFile << "Galutine suma:  " << fixed << setprecision(2) << galutine << " EUR\n"; // <-- pridetas formatavimas
 
     outFile.close();
+    cout << "\nSaskaita issaugota\n";
 }
 
 int main() {
@@ -97,7 +100,7 @@ int main() {
         }
 
         int kiekis;
-        cout << "Kiekis: ";
+        cout << "Patiekalo kiekis: ";
         cin >> kiekis;
 
         pasirinkimai[n] = pasirinkimas - 1;
